@@ -101,14 +101,14 @@ class Primo implements Runnable {
 //Classe da aplicação (método main)
 //cria o pool, envia tarefas e encerra
 class MyPool {
-    private static final int NTHREADS = 1;
+    private static final int NTHREADS = 10;
 
     public static void main (String[] args) {
       //--PASSO 2: cria o pool de threads
       FilaTarefas pool = new FilaTarefas(NTHREADS); 
       
       //--PASSO 3: dispara a execução dos objetos runnable usando o pool de threads
-      for (int i = 0; i < 25; i++) {
+      for (int i = 0; i < 25; i++) { //variar para testar
         final String m = "Hello da tarefa " + i;
         //Runnable hello = new Hello(m);
         //pool.execute(hello);
